@@ -556,7 +556,29 @@ window.COURSE = {
       ],
     },
     {
-      key: 'manners', level: 'A1', title: 'Unit 24 · Good manners',
+      key: 'faith', level: 'A1', title: 'Unit 24 · Faith',
+      items: [
+        I('god', 'God, the Lord', 'Chúa.', '[Chúa] is the Lord, for Catholics and Protestants. Everyone else calls on [Trời], the sky.'),
+        I('church-sunday', 'on Sunday I go to church', 'Chủ nhật tôi đi nhà thờ.', "[Chủ nhật] is the Lord's day, and [nhà thờ] is a house of worship.", [['I go to church', 'tôi đi nhà thờ.']]),
+        I('mass', 'what time is Mass?', 'Mấy giờ có lễ?', '[Lễ] is a ceremony, and a holiday.'),
+        I('christian', "I'm a Christian", 'Tôi theo đạo Chúa.', '[Theo] is follow, and [đạo] is a religion, a way. A Buddhist follows [đạo Phật].', [['the Christian faith', 'đạo Chúa.']]),
+        I('believe', 'I believe in God', 'Tôi tin Chúa.', '[Tin] is believe, trust.'),
+        I('pray', 'I pray', 'Tôi cầu nguyện.'),
+        I('pray-for-you', "I'll pray for you", 'Tôi sẽ cầu nguyện cho {>anh|chị}.', '[Sẽ] is will, and [cho] is for.', [['for you', 'cho {>anh|chị}.']]),
+        I('bible', 'the Bible', 'Kinh Thánh.', '[Kinh] is a holy text, and [thánh] is holy.'),
+        I('jesus', 'Jesus', 'Chúa Giê-su.'),
+        I('god-loves', 'God loves you', 'Chúa yêu thương {>anh|chị}.', '[Yêu] and [thương] are both love.', [['loves you', 'yêu thương {>anh|chị}.']]),
+        I('thank-god', 'thank God', 'Tạ ơn Chúa.', '[Ơn] is a kindness you owe thanks for, as in [cảm ơn].'),
+        I('god-bless', 'God bless you', 'Xin Chúa ban phước cho {>anh|chị}.', '[Phước] is a blessing. The north says [phúc].', [['bless you', 'ban phước cho {>anh|chị}.']]),
+        I('peace', 'peace', 'Bình an.', 'Also safe and well: a wish for anyone setting off.'),
+        I('merry-christmas', 'happy Christmas!', 'Chúc mừng Giáng sinh!', '[Giáng sinh] is Christmas. Many people also say [Noel], from French.', [['Christmas', 'Giáng sinh!']]),
+        I('amen', 'amen', 'Amen.'),
+        I('pagoda-new-year', 'go to the pagoda at New Year', 'Đi chùa đầu năm.', '[Đầu năm] is the head of the year. Even people who are not religious go, to wish for luck.'),
+        I('incense', 'light incense for the ancestors', 'Thắp nhang cho ông bà.', '[Ông bà], grandparents, are also the ancestors. Nearly every home has an altar with their photos. [Nhang] is incense; the north says [hương].', [['for the ancestors', 'cho ông bà.']]),
+      ],
+    },
+    {
+      key: 'manners', level: 'A1', title: 'Unit 25 · Good manners',
       items: [
         I('please-sit', 'please sit down', 'Mời {>anh|chị} ngồi.', '[Mời] with a person: I invite you to.'),
         I('please-eat', 'please, eat', 'Mời {>anh|chị} ăn cơm.', 'Before a family meal, the younger ones say this to each older person.', [['eat', 'ăn cơm.']]),
@@ -579,7 +601,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'reactions', level: 'A1', title: 'Unit 25 · Reactions',
+      key: 'reactions', level: 'A1', title: 'Unit 26 · Reactions',
       items: [
         I('wow', 'oh my!', 'Trời ơi!', 'Calling on the sky. For good news, bad news and traffic.'),
         I('great', 'great!', 'Tuyệt vời!'),
@@ -602,7 +624,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'home', level: 'A1', title: 'Unit 26 · At home',
+      key: 'home', level: 'A1', title: 'Unit 27 · At home',
       items: [
         I('my-house', 'this is my house', 'Đây là nhà tôi.'),
         I('come-over', 'come to my house', 'Tới nhà tôi chơi.', '[Chơi] is play. At any age, visiting is playing.', [['to my house to visit', 'nhà tôi chơi.']]),
@@ -625,7 +647,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'problems', level: 'A1', title: 'Unit 27 · When things go wrong',
+      key: 'problems', level: 'A1', title: 'Unit 28 · When things go wrong',
       items: [
         I('have-problem', "there's a problem", 'Có vấn đề rồi.'),
         I('lost-phone', "I've lost my phone", 'Tôi bị mất điện thoại.', null, [['lost my phone', 'mất điện thoại.']]),
@@ -648,7 +670,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'opinions', level: 'A1', title: 'Unit 28 · What I think',
+      key: 'opinions', level: 'A1', title: 'Unit 29 · What I think',
       items: [
         I('i-think', "I think it's good", 'Tôi nghĩ là tốt.', '[Nghĩ] is think, and [là] here is that.', [["that it's good", 'là tốt.']]),
         I('what-think', 'what do you think?', '{>Anh|Chị} nghĩ sao?'),
@@ -671,7 +693,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'work', level: 'A1', title: 'Unit 29 · Work and study',
+      key: 'work', level: 'A1', title: 'Unit 30 · Work and study',
       items: [
         I('go-to-work', "I'm going to work", 'Tôi đi làm.'),
         I('work-where', 'where do you work?', '{>Anh|Chị} làm việc ở đâu?', null, [['work where?', 'làm việc ở đâu?']]),
@@ -694,7 +716,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'describing', level: 'A1', title: 'Unit 30 · Describing',
+      key: 'describing', level: 'A1', title: 'Unit 31 · Describing',
       items: [
         I('tall', "he's very tall", 'Anh ấy cao lắm.', '[Cao] is tall, high.', [['very tall', 'cao lắm.']]),
         I('young-old', "she's still young", 'Cô ấy còn trẻ.', '[Trẻ] is young.'),
@@ -717,7 +739,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'past', level: 'A2', title: 'Unit 31 · What happened',
+      key: 'past', level: 'A2', title: 'Unit 32 · What happened',
       items: [
         I('did-yesterday', 'what did you do yesterday?', 'Hôm qua {>anh|chị} làm gì?', 'Nothing marks the past here but [hôm qua], yesterday. The time word is enough.', [['what did you do?', '{>anh|chị} làm gì?']]),
         I('went-market', 'yesterday I went to the market', 'Hôm qua tôi đi chợ.', null, [['I went to the market', 'tôi đi chợ.']]),
@@ -740,7 +762,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'future', level: 'A2', title: "Unit 32 · What's next",
+      key: 'future', level: 'A2', title: "Unit 33 · What's next",
       items: [
         I('will-go', "tomorrow I'll go to Da Nang", 'Ngày mai tôi sẽ đi Đà Nẵng.', '[Sẽ] before the verb is will. With a time word you can leave it out.', [["I'll go to Da Nang", 'tôi sẽ đi Đà Nẵng.']]),
         I('will-call', "I'll call you", 'Tôi sẽ gọi cho {>anh|chị}.', '[Gọi cho] is phone someone.', [['call you', 'gọi cho {>anh|chị}.']]),
@@ -762,7 +784,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'doing-now', level: 'A2', title: 'Unit 33 · Right now',
+      key: 'doing-now', level: 'A2', title: 'Unit 34 · Right now',
       items: [
         I('doing-what', 'what are you doing?', '{>Anh|Chị} đang làm gì vậy?', '[Đang] with a verb is the -ing of English.', [['doing what?', 'đang làm gì vậy?']]),
         I('im-eating', "I'm eating", 'Tôi đang ăn.'),
@@ -784,7 +806,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'comparing', level: 'A2', title: 'Unit 34 · Comparing',
+      key: 'comparing', level: 'A2', title: 'Unit 35 · Comparing',
       items: [
         I('bigger-than', 'Saigon is bigger than Da Nang', 'Sài Gòn lớn hơn Đà Nẵng.', null, [['than Da Nang', 'hơn Đà Nẵng.']]),
         I('cheaper-one', 'this one is cheaper', 'Cái này rẻ hơn.'),
@@ -806,7 +828,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'connectors', level: 'A2', title: 'Unit 35 · Joining it up',
+      key: 'connectors', level: 'A2', title: 'Unit 36 · Joining it up',
       items: [
         I('and-then', 'and then we went home', 'Rồi mình đi về nhà.', '[Về nhà] is go home.', [['went home', 'đi về nhà.']]),
         I('but-expensive', 'beautiful, but expensive', 'Đẹp nhưng mà mắc.', '[Nhưng mà] is a softer but.', [['but expensive', 'nhưng mà mắc.']]),
@@ -829,7 +851,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'story', level: 'A2', title: 'Unit 36 · Telling a story',
+      key: 'story', level: 'A2', title: 'Unit 37 · Telling a story',
       items: [
         I('once', 'one day', 'Một hôm.', '[Hôm] is a day, in stories and in [hôm nay].'),
         I('long-ago', 'once upon a time', 'Ngày xưa.', '[Xưa] is long ago.'),

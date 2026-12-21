@@ -58,6 +58,7 @@
   // Words of two syllables or more (Vietnamese writes a space inside them). In the course each is one word:
   // it lights up, plays and is explained as a whole. Made from app/lexicon.js; tools/vi.py reads this list too.
   const COMPOUNDS = [
+    'cầu nguyện', 'kinh thánh', 'giê-su', 'yêu thương', 'tạ ơn', 'ban phước', 'bình an', 'giáng sinh', 'đầu năm', 'ông bà',
     'a lô', 'anh chị em', 'anh trai', 'anh ấy', 'ba mươi', 'ba mẹ', 'bao giờ', 'bao lâu', 'bao nhiêu', 'bao xa',
     'buồn ngủ', 'buổi trưa', 'buổi tối', 'bà cháu', 'bà cụ', 'bà ngoại', 'bà nội', 'bài hát', 'bài tập', 'bác sĩ',
     'bánh mì', 'bây giờ', 'bãi biển', 'bìm bịp', 'bình tĩnh', 'bí rợ', 'bưu điện', 'bản đồ', 'bảo hiểm', 'bất ngờ',
@@ -98,7 +99,7 @@
   // has one recording and one meaning however it is written). tools/vi.py reads this list too.
   const NAMES = [
     'việt nam', 'sài gòn', 'hội an', 'đà lạt', 'hà nội', 'đà nẵng', 'nha trang', 'phú quốc', 'thái sơn', 'minh',
-    'lan', 'tuấn', 'hương', 'huế', 'mỹ', 'nam', 'bắc', 'tết', 'zalo', 'facebook', 'canada',
+    'lan', 'tuấn', 'hương', 'huế', 'mỹ', 'nam', 'bắc', 'tết', 'chúa', 'giê-su', 'giêsu', 'kinh thánh', 'giáng sinh', 'phật', 'zalo', 'facebook', 'canada',
   ];
   const LET = 'A-Za-zÀ-ɏḀ-ỿ';
   const SYL = new RegExp(`[${LET}]+`, 'g');

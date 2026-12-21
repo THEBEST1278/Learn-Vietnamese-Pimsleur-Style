@@ -26,13 +26,13 @@ anyone who likes to see the road ahead. About 15 to 30 minutes a day.
 
 ## Week 4: everyday life
 
-- Units 23 to 30: the city, manners, reactions, home, problems, opinions, work, describing things.
+- Units 23 to 31: the city, faith, manners, reactions, home, problems, opinions, work, describing things.
 - **Sounds › Read:** read the phrases you already know by ear. The marks tell you the tone every time.
 - Keep the daily Words session even on busy days: a short review beats a skipped day.
 
 ## After the first month
 
-A2 (Units 31 to 36) teaches the past (*rồi*, *hôm qua*), plans (*sẽ*, *sắp*), what is happening now (*đang*),
+A2 (Units 32 to 37) teaches the past (*rồi*, *hôm qua*), plans (*sẽ*, *sắp*), what is happening now (*đang*),
 comparing (*lớn hơn*, *đẹp nhất*) and how to tell a story, all by ear. And learn a song: *Bắc kim thang*, which
 children in the south sing hopping in a ring.
 

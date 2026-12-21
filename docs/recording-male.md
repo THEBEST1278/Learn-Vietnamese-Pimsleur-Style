@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1836 recorded so far.
+For a man: these are the forms a man says. 0 of 1889 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1261,7 +1261,67 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3157f5e03d` | Phải cởi giày ra không? | fải kủhy yài rah khohng? | conversation: Do I have to take off my shoes? |  |
 | `5ee46606cd` | Phải. Coi chừng túi xách nha. | fải. koy chèung tóoy sáit nyah. | conversation: Yes. And watch out for your bag. |  |
 
-## Unit 24 · Good manners
+## Unit 24 · Faith
+
+| File name | Vietnamese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0e3fca2693` | Chúa. | chóoa. | God, the Lord |  |
+| `d5a305b66d` | Chúa | chóoa | example in the note for: God, the Lord |  |
+| `55ae2176fc` | Chủ nhật tôi đi nhà thờ. | chỏo nyụht tohy dee nyàh tʰùh. | on Sunday I go to church |  |
+| `ca379d7528` | tôi đi nhà thờ. | tohy dee nyàh tʰùh. | part of: on Sunday I go to church |  |
+| `adf3b88f40` | nhà thờ | nyàh tʰùh | example in the note for: on Sunday I go to church |  |
+| `79f8d35456` | Mấy giờ có lễ? | múhy yùh káw lãy? | what time is Mass? |  |
+| `6b0f6f0951` | Lễ | lãy | example in the note for: what time is Mass? |  |
+| `d1b67717d1` | Tôi theo đạo Chúa. | tohy tʰehw dọw chóoa. | I'm a Christian |  |
+| `f778960963` | đạo Chúa. | dọw chóoa. | part of: I'm a Christian |  |
+| `5e9b91d5bb` | Theo | tʰehw | example in the note for: I'm a Christian |  |
+| `4ea39ef6c9` | đạo | dọw | example in the note for: I'm a Christian |  |
+| `2804a54a17` | đạo Phật | dọw fụht | example in the note for: I'm a Christian |  |
+| `bccf0877aa` | Tôi tin Chúa. | tohy teen chóoa. | I believe in God |  |
+| `3f6d6a8699` | Tin | teen | example in the note for: I believe in God |  |
+| `728fed2273` | Tôi cầu nguyện. | tohy kùhw ngwyẹn. | I pray |  |
+| `1e534c7d19` | Tôi sẽ cầu nguyện cho anh. | tohy shẽh kùhw ngwyẹn chaw ain. | I'll pray for you (to a man) |  |
+| `05151e62bf` | cho anh. | chaw ain. | part of: I'll pray for you |  |
+| `8877de359a` | Sẽ | shẽh | example in the note for: I'll pray for you |  |
+| `5a6e35513b` | cho | chaw | example in the note for: I'll pray for you |  |
+| `0c73e2f8b9` | Tôi sẽ cầu nguyện cho chị. | tohy shẽh kùhw ngwyẹn chaw chẹe. | I'll pray for you (to a woman) |  |
+| `89b5422a88` | cho chị. | chaw chẹe. | part of: I'll pray for you |  |
+| `660b471523` | Kinh Thánh. | kihn tʰáin. | the Bible |  |
+| `c0e88d2d03` | Kinh | kihn | example in the note for: the Bible |  |
+| `68c8cc5e9a` | thánh | tʰáin | example in the note for: the Bible |  |
+| `4f56f56010` | Chúa Giê-su. | chóoa ye-shoo. | Jesus |  |
+| `891001dfe7` | Chúa yêu thương anh. | chóoa yew tʰeuhng ain. | God loves you (to a man) |  |
+| `9573fa5d13` | yêu thương anh. | yew tʰeuhng ain. | part of: God loves you |  |
+| `5c76da3bd9` | thương | tʰeuhng | example in the note for: God loves you |  |
+| `0ceb66c441` | Chúa yêu thương chị. | chóoa yew tʰeuhng chẹe. | God loves you (to a woman) |  |
+| `822e5ff082` | yêu thương chị. | yew tʰeuhng chẹe. | part of: God loves you |  |
+| `1c9d05e684` | Tạ ơn Chúa. | tạh uhn chóoa. | thank God |  |
+| `472acd961d` | Ơn | uhn | example in the note for: thank God |  |
+| `1bb7d502f6` | Xin Chúa ban phước cho anh. | seen chóoa bahn féuhk chaw ain. | God bless you (to a man) |  |
+| `7ea5b28588` | ban phước cho anh. | bahn féuhk chaw ain. | part of: God bless you |  |
+| `a1a25e7854` | Phước | féuhk | example in the note for: God bless you |  |
+| `086e5b8e5f` | phúc | fóok | example in the note for: God bless you |  |
+| `40a405a525` | Xin Chúa ban phước cho chị. | seen chóoa bahn féuhk chaw chẹe. | God bless you (to a woman) |  |
+| `7edaebaaa7` | ban phước cho chị. | bahn féuhk chaw chẹe. | part of: God bless you |  |
+| `8fc3fd53b4` | Bình an. | bìhn ahn. | peace |  |
+| `999adae59b` | Chúc mừng Giáng sinh! | chóok mèung yáhng shihn! | happy Christmas! |  |
+| `43b4218f86` | Giáng sinh! | yáhng shihn! | part of: happy Christmas! |  |
+| `543bb69485` | Giáng sinh | yáhng shihn | example in the note for: happy Christmas! |  |
+| `93fa067b52` | Noel | noel | example in the note for: happy Christmas! |  |
+| `251ae9e67f` | Amen. | amen. | amen |  |
+| `1a9ef062b0` | Đi chùa đầu năm. | dee chòoa dùhw nam. | go to the pagoda at New Year |  |
+| `637e4ffdce` | Đầu năm | dùhw nam | example in the note for: go to the pagoda at New Year |  |
+| `84db0d5755` | Thắp nhang cho ông bà. | tʰáp nyahng chaw ohng bàh. | light incense for the ancestors |  |
+| `0f2babf940` | cho ông bà. | chaw ohng bàh. | part of: light incense for the ancestors |  |
+| `4469ed9564` | Ông bà | ohng bàh | example in the note for: light incense for the ancestors |  |
+| `98d5d66f91` | Nhang | nyahng | example in the note for: light incense for the ancestors |  |
+| `1abbeaa588` | hương | heuhng | example in the note for: light incense for the ancestors |  |
+| `749d48fcfc` | Tôi đi nhà thờ. Chủ nhật tôi đi nhà thờ. | tohy dee nyàh tʰùh. chỏo nyụht tohy dee nyàh tʰùh. | conversation: I'm going to church. On Sunday I go to church. |  |
+| `bebb570f7e` | Vậy hả? Mẹ tôi bị bệnh rồi. | vụhy hảh? mẹh tohy bẹe bạyn ròhy. | conversation: Really? My mother is ill. |  |
+| `06d155585a` | Tôi sẽ cầu nguyện cho mẹ chị. | tohy shẽh kùhw ngwyẹn chaw mẹh chẹe. | conversation: I'll pray for your mother. |  |
+| `4f842c9885` | Cảm ơn. Xin Chúa ban phước cho chị! | kảhm uhn. seen chóoa bahn féuhk chaw chẹe! | conversation: Thank you. God bless you! |  |
+
+## Unit 25 · Good manners
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1318,7 +1378,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5234731e30` | Ăn thêm nữa đi! | an tʰaym nẽua dee! | conversation: Have some more! |  |
 | `e515288043` | Cảm ơn, tôi no rồi. Tôi xin phép về trước. | kảhm uhn, tohy naw ròhy. tohy seen féhp vày tréuhk. | conversation: Thank you, I'm full. I'll be off now. |  |
 
-## Unit 25 · Reactions
+## Unit 26 · Reactions
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1331,7 +1391,6 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `100d35aedb` | Tiếc quá! | tyék kwáh! | what a pity! |  |
 | `d3a1de1e40` | Tội nghiệp quá! | tọhy ngyẹp kwáh! | poor thing! |  |
 | `328cdc5072` | Không tin được! | khohng teen dẹuhk! | no way! I can't believe it |  |
-| `3f6d6a8699` | Tin | teen | example in the note for: no way! I can't believe it |  |
 | `9d5f3f303e` | Mắc cười quá. | mák kèuhy kwáh. | that's so funny |  |
 | `3e3c1008c2` | Cười | kèuhy | example in the note for: that's so funny |  |
 | `82e305ada4` | mắc cười | mák kèuhy | example in the note for: that's so funny |  |
@@ -1363,7 +1422,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `52cfd701ec` | Con mèo ở với chị nha! | kawn mèhw ủh vúhy chẹe nyah! | conversation: The cat's staying with you! |  |
 | `34211e31a1` | Không giỡn đâu! | khohng yũhn duhw! | conversation: I'm not joking! |  |
 
-## Unit 26 · At home
+## Unit 27 · At home
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1422,7 +1481,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7885bf4a41` | Chị ở lại ăn cơm nha? | chẹe ủh lại an kuhm nyah? | conversation: Will you stay for dinner? |  |
 | `2a7feec517` | Dạ. Ăn xong để tôi rửa chén. | yạh. an sawng dảy tohy rẻua chéhn. | conversation: Yes. I'll wash the dishes afterwards. |  |
 
-## Unit 27 · When things go wrong
+## Unit 28 · When things go wrong
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1472,7 +1531,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `03dc9c6f60` | Chết, tôi quên đổ xăng! | cháyt, tohy kwayn dỏh sang! | conversation: Oops, I forgot to fill up! |  |
 | `0d9de4762f` | Không sao. Để tôi giúp chị. | khohng show. dảy tohy yóop chẹe. | conversation: Never mind. Let me help you. |  |
 
-## Unit 28 · What I think
+## Unit 29 · What I think
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1519,7 +1578,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a7b22ca994` | Có lẽ. Nhưng chị nói đúng hết rồi. | káw lẽh. nyeung chẹe nóy dóong háyt ròhy. | conversation: Maybe. But you're saying everything right. |  |
 | `775cfce192` | Tôi hy vọng vậy. Mỗi ngày tôi học một chút. | tohy hee vạwng vụhy. mõhy ngài tohy hạwk mọht chóot. | conversation: I hope so. I study a little every day. |  |
 
-## Unit 29 · Work and study
+## Unit 30 · Work and study
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1571,7 +1630,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6fd19da800` | Mấy giờ chị tan làm? | múhy yùh chẹe tahn làhm? | conversation: What time do you finish work? |  |
 | `07700b0c6d` | Năm giờ. Mai tôi được nghỉ. | nam yùh. mai tohy dẹuhk ngẻe. | conversation: Five. I have the day off tomorrow. |  |
 
-## Unit 30 · Describing
+## Unit 31 · Describing
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1628,7 +1687,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a6ca83b088` | Có phải nó đang ăn bánh mì không? | káw fải náw dahng an báin mèe khohng? | conversation: Is he eating a banh mi? |  |
 | `8120407c83` | Đúng rồi! Cảm ơn chị! | dóong ròhy! kảhm uhn chẹe! | conversation: That's him! Thank you! |  |
 
-## Unit 31 · What happened
+## Unit 32 · What happened
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1685,13 +1744,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `31fedc5ae1` | Chưa. Tôi chưa bao giờ đi Huế. | cheua. tohy cheua bow yùh dee hwáy. | conversation: No. I've never been to Hue. |  |
 | `6578a918c0` | Tôi mua quà cho chị rồi nè. | tohy mooa kwàh chaw chẹe ròhy nèh. | conversation: I bought you a present. Here. |  |
 
-## Unit 32 · What's next
+## Unit 33 · What's next
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `d2d68d52c5` | Ngày mai tôi sẽ đi Đà Nẵng. | ngài mai tohy shẽh dee dàh nãng. | tomorrow I'll go to Da Nang |  |
 | `8bed6d7307` | tôi sẽ đi Đà Nẵng. | tohy shẽh dee dàh nãng. | part of: tomorrow I'll go to Da Nang |  |
-| `8877de359a` | Sẽ | shẽh | example in the note for: tomorrow I'll go to Da Nang |  |
 | `f1b7e56c02` | Tôi sẽ gọi cho anh. | tohy shẽh gọy chaw ain. | I'll call you (to a man) |  |
 | `3a828d334d` | gọi cho anh. | gọy chaw ain. | part of: I'll call you |  |
 | `de6a4e91e1` | Gọi cho | gọy chaw | example in the note for: I'll call you |  |
@@ -1743,7 +1801,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2051f65764` | Buồn quá! Khi nào chị quay lại? | bwòhn kwáh! khee nòw chẹe kwai lại? | conversation: How sad! When will you come back? |  |
 | `0266aeb10c` | Năm sau. Tôi hứa! | nam show. tohy héua! | conversation: Next year. I promise! |  |
 
-## Unit 33 · Right now
+## Unit 34 · Right now
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1793,7 +1851,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `828ca5c59a` | Chị mời tôi mà! | chẹe mùhy tohy màh! | conversation: You invited me! |  |
 | `1ee5771981` | Chết, tôi quên! Tới đi, gần xong rồi. | cháyt, tohy kwayn! túhy dee, gùhn sawng ròhy. | conversation: Oops, I forgot! Come on over, it's almost done. |  |
 
-## Unit 34 · Comparing
+## Unit 35 · Comparing
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1840,7 +1898,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `58ab9412ea` | Vậy bãi biển nào đẹp nhất? | vụhy bãi byẻn nòw dẹhp nyúht? | conversation: So which beach is the most beautiful? |  |
 | `8f6013489b` | Phú Quốc! | fóo kwóhk! | conversation: Phu Quoc! |  |
 
-## Unit 35 · Joining it up
+## Unit 36 · Joining it up
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1889,7 +1947,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bf043c3961` | Trà. Tôi cũng thích cà phê, nhưng mà tối rồi. | tràh. tohy kõong tʰíht kàh fay, nyeung màh tóhy ròhy. | conversation: Tea. I like coffee too, but it's evening. |  |
 | `1ec880da69` | Nếu rảnh thì mai đi chơi nha. | náyw rảin tʰèe mai dee chuhy nyah. | conversation: If you're free, let's go out tomorrow. |  |
 
-## Unit 36 · Telling a story
+## Unit 37 · Telling a story
 
 | File name | Vietnamese | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
