@@ -60,7 +60,7 @@ def word_timing(text, bounds):
             end = at + len(word)
             cursor = end
         start = round(b['offset'] / 10000)  # edge-tts times are in 100 ns ticks
-        pieces.append([start, start + round(b['duration'] / 10000), end])
+        pieces.append([start, start + (round(b['duration'] / 10000) if b['duration'] < 3e8 else 350), end])
     ends = ru.word_ends(text)
     out, cur, prev_end = [], None, 0
     for k, (start, stop, end) in enumerate(pieces):

@@ -146,6 +146,7 @@
     let i = 0;
     function show() {
       const p = flat[i]; if (!p) return;
+      dropRecording();
       $('secTitle').textContent = `${p.title} · ${i + 1} of ${flat.length}`;
       $('text').textContent = p.text; $('rom').textContent = p.rom; $('en').textContent = p.en;
       $('file').innerHTML = `file name ${p.id}` + (inApp(p) ? ' · <span class="got">already in the app</span>' : kept(p) ? ' · <span class="got">kept on this device</span>' : '');
@@ -165,6 +166,11 @@
     const types = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg'];
     const mime = () => types.find(t => window.MediaRecorder?.isTypeSupported?.(t)) || '';
     const ext = t => /mp4|m4a|aac/.test(t) ? 'm4a' : /ogg/.test(t) ? 'ogg' : /wav/.test(t) ? 'wav' : 'webm';
+    // Moving to another phrase while recording: that take is thrown away, not kept under the wrong phrase.
+    function dropRecording() {
+      if (rec && rec.state === 'recording') { rec.onstop = null; rec.stop(); }
+      $('rec').textContent = '● Record'; $('rec').classList.remove('on');
+    }
     async function start() {
       try {
         stream = stream || await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true } });
@@ -180,6 +186,7 @@
         $('rec').textContent = '● Record again'; $('rec').classList.remove('on');
       };
       rec.start();
+      $('keep').disabled = true;
       $('rec').textContent = '■ Stop'; $('rec').classList.add('on'); $('state').textContent = 'Recording…';
     }
     $('rec').onclick = () => rec && rec.state === 'recording' ? rec.stop() : start();
