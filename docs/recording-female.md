@@ -33,9 +33,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d4a6555e85` | Nhiều | nyèw | example in the note for: thank you very much |  |
 | `0a4b6b004b` | Cảm ơn chị nhiều. | kảhm uhn chẹe nyèw. | thank you very much (to a woman) |  |
 | `edc051cd57` | Không có gì. | khohng káw yèe. | you're welcome |  |
-| `d214a20753` | Tôi tên là Lan. | tohy tayn làh lahn. | my name is {Minh/Lan} |  |
-| `e826b62a7b` | Tên | tayn | example in the note for: my name is {Minh/Lan} |  |
-| `989190ed01` | là | làh | example in the note for: my name is {Minh/Lan} |  |
+| `d214a20753` | Tôi tên là Lan. | tohy tayn làh lahn. | my name is Lan |  |
+| `e826b62a7b` | Tên | tayn | example in the note for: my name is Lan |  |
+| `989190ed01` | là | làh | example in the note for: my name is Lan |  |
 | `c5156714dd` | Anh tên gì? | ain tayn yèe? | what's your name? (to a man) |  |
 | `85de740773` | tên gì? | tayn yèe? | part of: what's your name? |  |
 | `6124e90d12` | Chị tên gì? | chẹe tayn yèe? | what's your name? (to a woman) |  |
@@ -62,8 +62,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bcb7c808a2` | gặp lại! | gạp lại! | part of: see you again! |  |
 | `d7bc519bc4` | Hẹn | hẹhn | example in the note for: see you again! |  |
 | `d4397b1147` | gặp lại | gạp lại | example in the note for: see you again! |  |
-| `c731160bc1` | Chào anh! Tôi tên là Lan. Anh tên gì? | chòw ain! tohy tayn làh lahn. ain tayn yèe? | conversation: Hello! My name is {Minh/Lan}. What's your name? |  |
-| `3bf8da28df` | Tôi tên là Hương. Rất vui được gặp anh. | tohy tayn làh heuhng. rúht vooy dẹuhk gạp ain. | conversation: My name is {Tuan/Huong}. Nice to meet you. |  |
+| `c731160bc1` | Chào anh! Tôi tên là Lan. Anh tên gì? | chòw ain! tohy tayn làh lahn. ain tayn yèe? | conversation: Hello! My name is Lan. What's your name? |  |
+| `3bf8da28df` | Tôi tên là Hương. Rất vui được gặp anh. | tohy tayn làh heuhng. rúht vooy dẹuhk gạp ain. | conversation: My name is Huong. Nice to meet you. |  |
 | `b5c997e425` | Tôi khỏe, cảm ơn. Còn anh? | tohy khwẻh, kảhm uhn. kàwn ain? | conversation: I'm fine, thank you. And you? |  |
 | `123c2e649d` | Tôi cũng khỏe. Hẹn gặp lại! | tohy kõong khwẻh. hẹhn gạp lại! | conversation: I'm fine too. See you again! |  |
 
@@ -1162,7 +1162,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `2d4823df4d` | A lô? | ah loh? | hello? (on the phone) |  |
 | `140e444b41` | Ai gọi đó? | ai gọy dáw? | who's calling? |  |
-| `508a4506d5` | Tôi là Lan nè. | tohy làh lahn nèh. | this is {Minh/Lan} speaking |  |
+| `508a4506d5` | Tôi là Lan nè. | tohy làh lahn nèh. | this is Lan speaking |  |
 | `a73cc718e3` | Cho tôi gặp anh Tuấn. | chaw tohy gạp ain twúhn. | can I speak to Tuan? |  |
 | `8552c5788a` | anh Tuấn. | ain twúhn. | part of: can I speak to Tuan? |  |
 | `13267d47ef` | Anh gọi lộn số rồi. | ain gọy lọhn shóh ròhy. | you have the wrong number (to a man) |  |
@@ -1200,7 +1200,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `667b034aae` | Nói chuyện sau nha! | nóy chwyẹn show nyah! | talk to you later! |  |
 | `c7b68b129d` | Nói chuyện | nóy chwyẹn | example in the note for: talk to you later! |  |
 | `672b8feb04` | A lô? Ai gọi đó? | ah loh? ai gọy dáw? | conversation: Hello? Who's calling? |  |
-| `284ac33135` | Tôi là Hương nè. Anh đang ở đâu? | tohy làh heuhng nèh. ain dahng ủh duhw? | conversation: It's {Tuan/Huong}. Where are you? |  |
+| `284ac33135` | Tôi là Hương nè. Anh đang ở đâu? | tohy làh heuhng nèh. ain dahng ủh duhw? | conversation: It's Huong. Where are you? |  |
 | `c7d3786cdc` | Tôi nghe không rõ. Nói lại đi. | tohy ngeh khohng rãw. nóy lại dee. | conversation: I can't hear you clearly. Say it again. |  |
 | `382ccc5312` | Anh đang ở đâu? | ain dahng ủh duhw? | conversation: Where are you? |  |
 | `2f5406aa12` | Tôi ở nhà. Điện thoại tôi sắp hết pin rồi. | tohy ủh nyàh. dyẹn tʰwại tohy sháp háyt pin ròhy. | conversation: I'm at home. My phone is about to run out of battery. |  |

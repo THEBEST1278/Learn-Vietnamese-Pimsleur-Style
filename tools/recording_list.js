@@ -31,7 +31,7 @@ function list(female) {
     if (seen.has(text)) return;
     seen.add(text);
     if (!manifest[text]) console.warn(`not in app/audio-manifest.js (run tools/generate_audio.py): ${text}`);
-    rows.push({ id: key(text), text, rom: LANG.fillForms(rom || (LANG.romanize ? LANG.romanize(th) : ''), female, listenerFemale), en, done: !!native[key(text)]?.[tag] });
+    rows.push({ id: key(text), text, rom: LANG.fillForms(rom || (LANG.romanize ? LANG.romanize(th) : ''), female, listenerFemale), en: LANG.fillForms(en, female, listenerFemale), done: !!native[key(text)]?.[tag] });
   };
   for (const unit of window.COURSE.units) {
     const rows = [];

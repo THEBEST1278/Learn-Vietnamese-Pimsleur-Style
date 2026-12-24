@@ -43,7 +43,11 @@ function addItem({ guid, deck, kind, en, th, rom, note, speaker }) {
       forms.push({ who: '', th: t, rom: romOf(th, rom, false, !!lf), audio: [['male', voiced(t)], ['female', voiced(t)]] });
     }
     const to = lf == null ? '' : ` (to a ${lf ? 'woman' : 'man'})`;
-    notes.push({ guid: guid + (lf == null ? '' : lf ? ':f' : ':m'), deck, kind, en: en + to, forms, note: noteText(note) });
+    // Marks in the meaning: a line has one speaker; a phrase has both forms on one card.
+    const slash = (m, a, b) => `${a} / ${b}`;
+    const mean = speaker != null ? fill(en, speaker, lf ?? !speaker)
+      : (lf == null ? en : en.replace(/\{>([^|{}]*)\|([^|{}]*)\}/g, (m, a, b) => (lf ? b : a))).replace(/\{>?([^|{}]*)\|([^|{}]*)\}/g, slash);
+    notes.push({ guid: guid + (lf == null ? '' : lf ? ':f' : ':m'), deck, kind, en: mean + to, forms, note: noteText(note) });
   }
 }
 
