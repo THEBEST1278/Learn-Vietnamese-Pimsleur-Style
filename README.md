@@ -84,7 +84,7 @@ app/dialogues.js        a conversation for each unit's Talk lesson
 app/lexicon.js          the meaning of each word, for the word card
 app/letters.js          the sounds, for the Sounds tab
 app/tones.js            the tone chart, the tone sets and the pairs for Tricky sounds
-app/drills.js           new sentences for Listen › New sentences
+app/drills.js           sentences for Listen: New sentences, Build, Fill in the blank, Write what you hear
 app/etymology.js        word stories and word families
 app/songs.js            the songs
 app/app.js              player, scheduling, speech, sessions (from the Thai course)
