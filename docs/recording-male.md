@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1889 recorded so far.
+For a man: these are the forms a man says. 0 of 1905 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -2084,3 +2084,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3ad35cb72e` | Bữa tối ở chợ. | bẽua tóhy ủh chụh. | example for ấ ề ổ ữ ợ: Dinner at the market. |  |
 | `60c7aafc10` | nhà lớn | nyàh lúhn | name of nhà lớn (letter) |  |
 | `8ef8c36998` | Phở bò Sài Gòn. | fủh bàw shài gàwn. | example for nhà lớn: Saigon beef pho. |  |
+
+## Short texts
+
+| File name | Vietnamese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e20c189d11` | mở cửa | mủh kẻua | Signs in town: Open |  |
+| `12dcccf0dd` | hôm nay đóng cửa | hohm nai dáwng kẻua | Signs in town: Closed today |  |
+| `3369e52b92` | lối ra | lóhy rah | Signs in town: Exit |  |
+| `0e49480926` | nhà vệ sinh | nyàh vạy shihn | Signs in town: Toilet |  |
+| `204e945ce5` | chào anh! xin lỗi, tôi tới trễ. | chòw ain! seen lõhy, tohy túhy trãy. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `d3df95807d` | chào chị! xin lỗi, tôi tới trễ. | chòw chẹe! seen lõhy, tohy túhy trãy. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `39e6264274` | trời đang mưa lớn. | trùhy dahng meua lúhn. | A friend who's late: It's raining a lot. |  |
+| `52aee7b8f6` | tôi đang ở trên xe buýt. | tohy dahng ủh trayn seh bwéet. | A friend who's late: I'm on the bus. |  |
+| `ed2d8a9973` | mười phút nữa tôi tới quán cà phê. | mèuhy fóot nẽua tohy túhy kwáhn kàh fay. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `ecb4b36189` | tôi đói bụng quá! hẹn gặp lại! | tohy dóy bọong kwáh! hẹhn gạp lại! | A friend who's late: I'm very hungry! See you soon! |  |
+| `1d1397003d` | một hôm, Hương đi chợ. | mọht hohm, heuhng dee chụh. | The lost wallet: One day Hương went to the market. |  |
+| `c6bc37aee3` | tự nhiên cô ấy nói: "bóp của tôi ở đâu?" | tẹu nyen koh úhy nóy: "báwp kỏoa tohy ủh duhw?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `44a35cacfa` | cô ấy lo lắm. | koh úhy law lám. | The lost wallet: She was very worried. |  |
+| `d37f68fe1b` | một người đàn ông nói: "cái bóp này của chị hả?" | mọht ngèuhy dàhn ohng nóy: "kái báwp nài kỏoa chẹe hảh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `c0ed148d11` | "dạ phải! cảm ơn!" Hương nói. | "yạh fải! kảhm uhn!" heuhng nóy. | The lost wallet: “Yes! Thank you!” said Hương. |  |
+| `3d37cb9062` | cuối cùng cô ấy vui lắm. "tạ ơn Chúa!" | kwóhy kòong koh úhy vooy lám. "tạh uhn chóoa!" | The lost wallet: In the end she was happy. “Thank God!” |  |

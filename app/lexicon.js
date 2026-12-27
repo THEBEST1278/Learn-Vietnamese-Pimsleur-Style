@@ -846,3 +846,13 @@ return {
   "ông bà": L("grandparents; the ancestors", ["ancestors", "grandparents"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "âm": { en: "sound (âm nhạc: music)", match: [] },
+  "buýt": { en: "(xe buýt: bus)", match: [] },
+  "đàn": { en: "(đàn ông: a man)", match: [] },
+  "trứng": { en: "an egg, eggs", match: ["eggs"] },
+  "cà": { en: "(cà chua: tomato, cà phê: coffee)", match: [] },
+  "cá": { en: "fish", match: ["fish"] },
+});
